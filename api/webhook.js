@@ -39,7 +39,7 @@ const BOSS_CONFIGS = [
   { name: '巨人', aliases: ['巨人', '巨', '22'], offset: 270, normal: 720, half: 360 },
   { name: '奈克', aliases: ['奈克', '奈', 'N'], offset: 270, normal: 480, half: 240 },
   { name: '烏勒', aliases: ['烏勒', '烏', '56'], offset: 270, normal: 480, half: 240 },
-  { name: '庫約', aliases: ['庫約', '库約', '庫'], offset: 280, normal: 240, half: 120 },
+  { name: '庫約', aliases: ['庫約', '庫約', '庫'], offset: 280, normal: 240, half: 120 },
   { name: '蛇女', aliases: ['蛇女', '蛇', '123'], offset: 300, normal: 480, half: 240 },
   { name: '狼王', aliases: ['狼王', '狼', 'W'], offset: 310, normal: 480, half: 240 },
   { name: '四色', aliases: ['四色', '四', '4P'], offset: 330, normal: 720, half: 720 },
@@ -61,25 +61,25 @@ const FIXED_SCHEDULE = {
   1: [
     { hour: 18, min: 0, names: ['克特', '阿勒尼亞'] },
     { hour: 18, min: 15, names: ['巫師', '變怪'] },
-    { hour: 18, min: 30, names: ['死亡(炎魔五樓)', '巨蟻女王'] },
+    { hour: 18, min: 30, names: ['死亡(火焰五樓)', '巨蟻女王'] },
     { hour: 19, min: 45, names: ['萊奧斯', '死亡騎士', '鑽石高崙'] },
   ],
   2: [
     { hour: 18, min: 0, names: ['克特', '阿勒尼亞'] },
     { hour: 18, min: 15, names: ['巫師', '變怪'] },
-    { hour: 18, min: 30, names: ['古拉(火焰五樓)', '巨蟻女王'] },
+    { hour: 18, min: 30, names: ['古拉(炎魔五樓)', '巨蟻女王'] },
     { hour: 19, min: 45, names: ['萊奧斯', '死亡騎士', '船長卡利索'] },
   ],
   3: [
     { hour: 18, min: 0, names: ['克特', '阿勒尼亞'] },
     { hour: 18, min: 15, names: ['巫師', '變怪'] },
-    { hour: 18, min: 30, names: ['死亡(炎魔)', '巨蟻女王'] },
+    { hour: 18, min: 30, names: ['死亡(火焰)', '巨蟻女王'] },
     { hour: 19, min: 45, names: ['萊奧斯', '死亡騎士', '疾風巨大飛龍'] },
   ],
   4: [
     { hour: 18, min: 0, names: ['克特', '阿勒尼亞'] },
     { hour: 18, min: 15, names: ['巫師', '變怪'] },
-    { hour: 18, min: 30, names: ['古拉(火焰五樓)', '巨蟻女王'] },
+    { hour: 18, min: 30, names: ['古拉(炎魔五樓)', '巨蟻女王'] },
     { hour: 19, min: 45, names: ['萊奧斯', '死亡騎士', '巨大蜈蚣'] },
   ],
   5: [
